@@ -1,0 +1,177 @@
+/* intuitivnější box-sizing pro všechny prvky na stránce */
+html { box-sizing: border-box; }
+*, ::before, ::after { box-sizing: inherit; }
+
+
+/*
+	Poznámky:
+	- maximální šířka obsahu uvnitř sekcí je 1100px
+	- "pruh" s obsahem obsah je vycentrovaný na stránce
+	- všechny sekce mají nahoře a dole padding 80px
+	- kromě hlavičky a patičky, které mají jen 30px
+	- nadpisy jsou fontem Playfair Display, tučně
+	- veškerý další text na stránce fontem Lora
+	- výchozí velikost textu na stránce je 18px, řádkování 1.5
+
+	Velikosti nadpisů:
+	h1 - 52px  (nadpis v horní Hero sekci s cupcakem)
+	h2 - 36px  (nadpisy v dalších sekcích)
+	h3 - 18px  (název produktu v Dnešní nabídce)
+	Nadpisy mají řádkování jen 1.25
+
+	Barvy:
+	#f195b2		růžová - tlačítka a zvýraznění
+	#d2567d		tmavá růžová - hover/aktivní tlačítka
+	#3e606b		tmavá tyrkysová - na nadpisy
+	#242424		(skoro) černá - na běžný text
+	#f0f0f0		světle šedé pozadí prostřední sekce
+	#303339		tmavé pozadí patičky
+*/
+
+
+body {
+	margin: 0;
+	font-family: 'Lora', serif;
+	font-size: 18px;
+	line-height: 1.5;
+	color:#242424 ;
+}
+
+.obsah-sekce{
+	max-width: 1100px;
+	margin:0 auto;
+	padding: 80px 20px;
+}
+
+h1,h2,h3{
+	font-family: 'Playfair Display', serif;
+	  line-height: 1.25;
+    color: #3e606b;
+    margin-top: 0;
+}
+
+h1 { font-size: 52px; color: #fff; }
+h2 { font-size: 36px; }
+h3 { font-size: 18px; }
+ 
+.hlavicka {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+ 
+.logo {
+    width: 170px;
+}
+ 
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+ 
+.menu a {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: #242424;
+}
+ 
+.menu a:hover {
+    background-color: #f195b2;
+    color: #fff;
+}
+ 
+.hero {
+    background-image: url(images/cupcake.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+ 
+.hero .obsah-sekce {
+    padding: 120px 20px;
+    max-width: 1100px;
+}
+ 
+.hero-text {
+    font-style: italic;
+    font-size: 24px;
+    max-width: 60%;
+}
+.hero h1 {
+    color: white;
+    max-width: 50%;
+}
+ 
+.dva-sloupce {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+ 
+.sloupec {
+    flex: 1;
+}
+ 
+.foto {
+    width: 100%;
+    border-radius: 5px;
+}
+ 
+.tlacitka {
+    margin-top: 30px;
+}
+ 
+.tlacitko {
+    display: inline-block;
+    background-color: #f195b2;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+ 
+.tlacitko:hover {
+    background-color: #d2567d;
+}
+ 
+.sekce-seda {
+    background-color: #f0f0f0;
+}
+ 
+.nabidka {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+ 
+.produkt {
+    background: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+    flex: 1;
+}
+ 
+.produkt img {
+    width: 100%;
+    display: block;
+}
+ 
+.produkt-obsah {
+    padding: 20px;
+}
+ 
+.paticka {
+    background-color: #303339;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+}
+ 
+
